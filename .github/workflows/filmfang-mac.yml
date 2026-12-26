@@ -1,4 +1,5 @@
 name: Build Cinera for Mac
+# Builds Cinera (video editor) and Trimly (video culling) from filmfang/.
 
 on:
   push:
